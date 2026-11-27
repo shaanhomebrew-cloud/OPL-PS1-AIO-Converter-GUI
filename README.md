@@ -2,26 +2,24 @@
 
 An all-in-one Windows application for preparing and installing **PlayStation 1 games** for **EMBER & POPStarter** on the PlayStation 2.
 
----------------------------------------------------------------------------------
-
-# ❤️ Credits
+------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Special Thanks
 
-**HugoPocked
-Gage H
-GDX
-uyjulian
-KrHACKen
-Ripto
-Berion
-Shaolin Assassin
-El_Isra
-R3Z3N
-Okeanos86 
-BeardedKraken13
-Gledson999
-Chris Putnam**
+**HugoPocked**
+**Gage H**
+**GDX**
+**uyjulian**
+**KrHACKen**
+**Ripto**
+**Berion**
+**Shaolin Assassin**
+**El_Isra**
+**R3Z3N**
+**Okeanos86 **
+**BeardedKraken13**
+**Gledson999**
+**Chris Putnam**
 
 A huge thank you to everyone in the PlayStation 2 homebrew community whose work, research, testing, documentation, and tools have helped keep the PS2 scene alive.
 
