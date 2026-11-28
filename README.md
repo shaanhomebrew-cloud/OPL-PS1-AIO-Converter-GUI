@@ -3,7 +3,7 @@
 An all-in-one Windows application for preparing and installing **PlayStation 1 games** for **EMBER & POPStarter** on the PlayStation 2.
 
 <div align="center">
-  <img src="assets/Home_page.png" alt="OPL PS1 AIO Converter - Select your PS1 emulator" width="850" />
+  <img src="assets/Home_page.jpg" alt="OPL PS1 AIO Converter - Select your PS1 emulator" width="850" />
 </div>
 
 ---
