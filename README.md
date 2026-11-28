@@ -1,6 +1,3 @@
-<div align="center">
-  <img src="banner.png" alt="Anti-AI Development Banner" width="100%" />
-</div>
 # OPL PS1 AIO Converter GUI
 
 An all-in-one Windows application for preparing and installing **PlayStation 1 games** for **EMBER & POPStarter** on the PlayStation 2.
@@ -33,3 +30,7 @@ Without your contributions, projects like this would not have been possible.
 Enjoy your PlayStation 1 library on the PlayStation 2!
 
 **Happy Gaming! 🎮**
+
+<div align="center">
+  <img src="banner.png" alt="Anti-AI Development Banner" width="100%" />
+</div>
