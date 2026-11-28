@@ -1,5 +1,6 @@
-https://github.com/shaanhomebrew-cloud/OPL-PS1-AIO-Converter-GUI/blob/main/banner.png
-
+<div align="center">
+  <img src="banner.png" alt="Anti-AI Development Banner" width="100%" />
+</div>
 # OPL PS1 AIO Converter GUI
 
 An all-in-one Windows application for preparing and installing **PlayStation 1 games** for **EMBER & POPStarter** on the PlayStation 2.
